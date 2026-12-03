@@ -1,6 +1,6 @@
 import { Target, RotateCcw, Plus } from "lucide-react";
 
-const Header = ({ openAddDialog }) => {
+const Header = ({ openAddDialog ,resetAll}) => {
   return (
     <header className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
       <div>
@@ -16,7 +16,7 @@ const Header = ({ openAddDialog }) => {
       </div>
 
       <div className="flex items-center gap-3">
-        <button className="flex items-center gap-2 rounded-xl border border-gray-200 bg-white px-5 py-3 text-base font-medium text-black transition hover:bg-gray-50">
+        <button onClick={resetAll} className="flex items-center gap-2 rounded-xl border border-gray-200 bg-white px-5 py-3 text-base font-medium text-black transition hover:bg-gray-50">
           <RotateCcw className="h-5 w-5" />
           Reset All
         </button>

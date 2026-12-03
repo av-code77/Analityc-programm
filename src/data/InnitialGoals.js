@@ -5,6 +5,7 @@ const initialGoals = [
     type: "daily",
     current: 2,
     target: 5,
+    unit: "hours",
     icon: "Code",
   },
   {
@@ -13,6 +14,7 @@ const initialGoals = [
     type: "daily",
     current: 3,
     target: 5,
+    unit: "documents",
     icon: "BookOpen",
   },
   {
@@ -21,6 +23,7 @@ const initialGoals = [
     type: "daily",
     current: 1,
     target: 2,
+    unit: "hours",
     icon: "Languages",
   },
   {
@@ -29,6 +32,7 @@ const initialGoals = [
     type: "weekly",
     current: 0,
     target: 1,
+    unit: "tasks",
     icon: "Target",
   },
   {
@@ -37,6 +41,7 @@ const initialGoals = [
     type: "weekly",
     current: 2,
     target: 4,
+    unit: "lessons",
     icon: "TrendingUp",
   },
 ];
